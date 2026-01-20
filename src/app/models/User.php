@@ -7,16 +7,19 @@ abstract class User {
     private string $firstName;
     private string $lastName;
     private string $email;  
+    private string $password;
     public function __construct(
         int $id,
         string $firstName,
         string $lastName,
-        string $email
+        string $email,
+        string $password
     ){
         $this->id = $id ;
         $this->firstName = $firstName ;
         $this->lastName = $lastName ;
         $this->email = $email ;
+        $this->password = $password ;
     }
     public function getId(): int {
         return $this->id;
@@ -30,6 +33,7 @@ abstract class User {
     public function getEmail(): string {
         return $this->email;
     }
-    
-
+    public function getPassword(): string {
+        return $this->password;
+    }
 }
